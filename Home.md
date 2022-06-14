@@ -21,7 +21,9 @@ Individual `<little-planet>` instances can be configured using attributes. Attri
 
 All valid attributes are:
   - `width` and `height` specify rendering dimensions. See the FIXME example for an in-depth explanation and sizing options.
-  - `src` is the source image URL. 
+  - `src` is the source image URL. Can be both relative or absolute, but note that cross-origin images need to be served with [CORS headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).
+  - [`inert`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/inert) makes the planet/panorama non-interactive. This also means that scrolling (over the image) is propagated to a parent scrollable element, such as the page itself.
+  - `mode` specifies one of the two cardinal viewing modes: `"planet"` or `"pano"`. When absent, the `"planet"` value is used.
 
 ## JS/DOM
 
