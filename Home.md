@@ -17,7 +17,11 @@ There are more HTML attributes that can be specified (see below). Alternatively,
 
 ## HTML
 
-Individual `<little-planet>` instances can be configured using attributes. Attribute values are only used to initialize the element, so it is pointless to modify them later. Also, JS properties are not reflected to attributes, so the DOM does not change during interaction.
+Individual `<little-planet>` instances can be configured using attributes. Attribute values are only used to initialize the element; this implies that
+  1. it is pointless to modify them later (they are not reflected to DOM properties),
+  1. they are not updated on interaction (DOM properties are not reflected back).
+
+This behavior might change in the future.
 
 All valid attributes are:
   - `width` and `height` specify rendering dimensions. See the FIXME example for an in-depth explanation and sizing options.
@@ -27,5 +31,28 @@ All valid attributes are:
 
 ## JS/DOM
 
+The JS API is used to configure and modify the `<little-planet>` at runtime. These properties have the same semantics as attributes:
+
+  - `width` and `height` (numbers)
+  - `src` (string)
+  - `inert` (boolean)
+  - `mode` (string, `"planet"` or `"pano"`)
+
+These properties are read-only:
+
+  - `planetSize` is the maximum theoretical size of the square planet image
+  - `canvas` is a shortcut to the underlying `<canvas>` element (if you need to access it directly)
+
+These properties are read/write:
+
+  - `camera` is an object describing current camera state; it contains three sub-properties. It is okay to set only some of them:
+    - `lat` (number): latitude, -90 <= lat <= 90
+    - `lon` (number): longitude, -180 <= lon <= 180
+    - `hfov` (number): horizontal field of view, 50 <= hfov <= 120
+
 
 ## Events
+
+You can listen for the following DOM events:
+  - `load` when an image URL is successfully loaded,
+  - `error` when the image cannot be fetched
