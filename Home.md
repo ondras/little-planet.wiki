@@ -1,7 +1,13 @@
 This wiki acts as an official documentation for the `<little-planet>` HTML element.
 
 # How to include
-TODO, because there are no good options right now.
+
+The `<little-planet>` element is distributed via [NPM](https://www.npmjs.com/package/little-planet). The canonical way is:
+  1. `npm install little-planet`
+  1. `<script type="module" src="node_modules/little-planet"></script>`
+
+Alternatively, you can use a CDN (such as jsDelivr) that can provide the necessary hosting:
+  1. `<script type="module" src="https://cdn.jsdelivr.net/npm/little-planet"></script>`
 
 # Basic usage
 
