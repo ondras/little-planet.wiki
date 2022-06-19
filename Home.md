@@ -6,8 +6,9 @@ The `<little-planet>` element is distributed via [NPM](https://www.npmjs.com/pac
   1. `npm install little-planet`
   1. `<script type="module" src="node_modules/little-planet"></script>`
 
-Alternatively, you can use a CDN (such as jsDelivr) that can provide the necessary hosting:
-  1. `<script type="module" src="https://cdn.jsdelivr.net/npm/little-planet"></script>`
+Alternatively, you can use a CDN (such as jsDelivr or UNPKG) that can provide the necessary hosting:
+  - `<script type="module" src="https://cdn.jsdelivr.net/npm/little-planet"></script>`
+  - `<script type="module" src="https://unpkg.com/little-planet"></script>`
 
 # Basic usage
 
