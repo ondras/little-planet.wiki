@@ -42,7 +42,7 @@ The JS API is used to configure and modify the `<little-planet>` at runtime. The
 
   - `width` and `height` (numbers)
   - `src` (string)
-  - `inert` (boolean)
+  - `static` (boolean)
   - `mode` (string, `"planet"` or `"pano"`)
 
 These properties are read-only:
@@ -55,7 +55,7 @@ These properties are read/write:
   - `camera` is an object describing current camera state; it contains three sub-properties. It is okay to set only some of them:
     - `lat` (number): latitude, -90 &leq; lat &leq; 90
     - `lon` (number): longitude, -180 &leq; lon &leq; 180
-    - `hfov` (number): horizontal field of view, 50 &leq; hfov &leq; 120
+    - `fov` (number): field of view (horizontal for landscape, vertical for portrait), 50 &leq; fov &leq; 120
 
 
 ## Events
