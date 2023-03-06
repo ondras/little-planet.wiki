@@ -33,7 +33,7 @@ This behavior might change in the future.
 All valid attributes are:
   - `width` and `height` specify rendering dimensions. See the [Sizes & Resolutions example](https://ondras.github.io/little-planet/sizes-resolutions.html) for an in-depth explanation and sizing options.
   - `src` is the source image URL. Can be both relative or absolute, but note that cross-origin images need to be served with [CORS headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).
-  - [`inert`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/inert) makes the planet/panorama non-interactive. This also means that scrolling (over the image) is propagated to a parent scrollable element, such as the page itself.
+  - `static` makes the planet/panorama non-interactive. This also means that scrolling (over the image) is propagated to a parent scrollable element, such as the page itself.
   - `mode` specifies one of the two cardinal viewing modes: `"planet"` or `"pano"`. When absent, the `"planet"` value is used.
 
 ## JS/DOM
